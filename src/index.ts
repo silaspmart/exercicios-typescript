@@ -1,8 +1,8 @@
 import { calculoDesconto } from "./exercicios/calculo-descontos";
-import { extrairNomes } from "./exercicios/usuarios";
+import { extrairUsuarios } from "./exercicios/usuarios";
 import { agruparEstoque } from "./exercicios/estoque";
-import { buscarPorId } from "./exercicios/buscaPorID";
-import { msgStatus, Status } from "./exercicios/statusPedido";
+import { buscarPorId } from "./exercicios/busca-ID";
+import { msgStatus, Status } from "./exercicios/status-pedido";
 
 console.clear();
 
@@ -24,7 +24,7 @@ const listaUsuarios = [
   { id: 5, nome: "Fernanda", email: "fernanda@email.com" },
 ];
 
-console.log("Exercício 2) Nomes:", extrairNomes(listaUsuarios));
+console.log("Exercício 2) Nomes:", extrairUsuarios(listaUsuarios));
 
 const listaProdutos = [
   { categoria: "ELETRONICOS", quantidade: 10 },
